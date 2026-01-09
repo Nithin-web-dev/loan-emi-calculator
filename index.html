@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loan EMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Loan / EMI Calculator</h1>
+
+    <div class="form-group">
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="loanAmount" placeholder="Enter loan amount">
+    </div>
+
+    <div class="form-group">
+        <label>Annual Interest Rate (%)</label>
+        <input type="number" id="interestRate" placeholder="Enter interest rate">
+    </div>
+
+    <div class="form-group">
+        <label>Tenure</label>
+        <input type="number" id="tenure" placeholder="Enter tenure">
+        <select id="tenureType">
+            <option value="months">Months</option>
+            <option value="years">Years</option>
+        </select>
+    </div>
+
+    <button onclick="calculateEMI()">Calculate EMI</button>
+
+    <div class="result">
+        <div class="result-box">
+            <h3>Monthly EMI</h3>
+            <p id="emi">₹0</p>
+        </div>
+        <div class="result-box highlight">
+            <h3>Total Interest</h3>
+            <p id="totalInterest">₹0</p>
+        </div>
+        <div class="result-box">
+            <h3>Total Payment</h3>
+            <p id="totalPayment">₹0</p>
+        </div>
+    </div>
+
+    <h2>Amortization Table</h2>
+    <table id="amortizationTable">
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>EMI</th>
+                <th>Principal</th>
+                <th>Interest</th>
+                <th>Balance</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
